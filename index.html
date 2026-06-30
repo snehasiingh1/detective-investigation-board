@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case File #2014 — The Midnight Mystery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="board-header">
+  <div class="header-tape tape-left"></div>
+  <div class="header-tape tape-right"></div>
+  <p class="case-number">CASE FILE #2015</p>
+  <h1 class="case-title">The Mystery Night</h1>
+  <div class="status-row">
+    <span class="status-dot"></span>
+    <span class="status-text">ACTIVE INVESTIGATION</span>
+  </div>
+</header>
+
+<main class="corkboard">
+
+  <!-- ============ CASE INFO + DETECTIVE PROFILE ============ -->
+  <section class="row two-col">
+    <div class="card paper pinned" style="--rot:-2deg">
+      <span class="pin"></span>
+      <h2 class="card-title">Case Information</h2>
+      <ul class="info-list">
+        <li><strong>Filed:</strong> March 14, 2015</li>
+        <li><strong>Location:</strong> Delhi</li>
+        <li><strong>Lead Agency:</strong> Secret Mission Agency</li>
+        <li><strong>Classification:</strong> Suspicious Death — Open Case</li>
+        <li><strong>Reporting Officer:</strong>Det. Sneha Singh</li>
+      </ul>
+    </div>
+
+    <div class="card paper pinned" style="--rot:1.5deg">
+      <span class="pin pin-red"></span>
+      <h2 class="card-title">Detective Profile</h2>
+      <div class="detective-block">
+         <div class="photo-frame">
+  <img src="C:\Users\sneha\OneDrive\Desktop\Detective Investigation\images\detctive.jpeg" alt="Detective Sneha Singh">
+</div>
+        </div>
+        <ul class="info-list">
+          <li><strong>Name:</strong> Det. Sneha Singh</li>
+          <li><strong>Badge No.:</strong> 4471</li>
+          <li><strong>Rank:</strong> Senior Detective</li>
+          <li><strong>Experience:</strong> 14 years</li>
+          <li><strong>Department:</strong> Homicide &amp; Major Crimes</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VICTIM CARD ============ -->
+  <section class="row">
+    <div class="card paper pinned victim-card" style="--rot:-1deg">
+      <span class="pin"></span>
+      <h2 class="card-title">🕯️ Victim</h2>
+      <div class="detective-block">
+        <div class="photo-frame">
+          <img src="images/victim.jpg" alt="Victim">
+        </div>
+        <ul class="info-list">
+          <li><strong>Name:</strong> Ramesh Jaiswal</li>
+          <li><strong>Age:</strong> 47</li>
+          <li><strong>Time of Incident:</strong> Approx. 7:45 PM</li>
+          <li><strong>Last Seen:</strong> Lobby of the Grand Hotel</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SUSPECTS ============ -->
+  <section class="row">
+    <h2 class="section-label">🔎 Suspects</h2>
+  </section>
+
+  <section class="thread-zone">
+    <svg class="thread-svg" viewBox="0 0 1000 260" preserveAspectRatio="none">
+      <line x1="500" y1="0" x2="125" y2="240" class="thread"></line>
+      <line x1="500" y1="0" x2="375" y2="240" class="thread"></line>
+      <line x1="500" y1="0" x2="625" y2="240" class="thread"></line>
+      <line x1="500" y1="0" x2="875" y2="240" class="thread"></line>
+    </svg>
+
+    <div class="suspect-grid">
+      <article class="card paper pinned suspect-card" style="--rot:-3deg">
+        <span class="pin pin-red"></span>
+        <div class="photo-frame small">
+            <img src="images/suspect1.jpg" alt="">
+        <p class="suspect-name">John </p>
+        <ul class="info-list tight">
+          <li><strong>Motive:</strong> Financial dispute</li>
+          <li><strong>Alibi:</strong> At restaurant</li>
+        </ul>
+      </article>
+
+      <article class="card paper pinned suspect-card" style="--rot:2deg">
+        <span class="pin pin-red"></span>
+        <div class="photo-frame small">
+           <img src="images/suspect2.jpg" alt="">
+        </div>
+        <p class="suspect-name">Karan Wadra</p>
+        <ul class="info-list tight">
+          <li><strong>Occupation:</strong> Hotel Manager</li>
+          <li><strong>Motive:</strong> Blackmail threat</li>
+          <li><strong>Alibi:</strong> Front desk, unverified</li>
+        </ul>
+      </article>
+
+      <article class="card paper pinned suspect-card" style="--rot:-1.5deg">
+        <span class="pin pin-red"></span>
+        <div class="photo-frame small">
+            <img src="images/suspect3.jpg" alt="">
+    </div>
+        <p class="suspect-name">Virendra Khanna</p>
+        <ul class="info-list tight">
+          <li><strong>Occupation:</strong> Business Partner</li>
+          <li><strong>Motive:</strong> Inheritance dispute</li>
+          <li><strong>Alibi:</strong> Claims he was traveling</li>
+        </ul>
+      </article>
+
+      <article class="card paper pinned suspect-card" style="--rot:3deg">
+        <span class="pin pin-red"></span>
+        <div class="photo-frame small">
+           <img src="images/suspect4.jpg" alt="">
+    </div>
+        <p class="suspect-name">Archana Gupta</p>
+        <ul class="info-list tight">
+          <li><strong>Occupation:</strong> Ex-Wife</li>
+          <li><strong>Motive:</strong> Custody &amp; settlement dispute</li>
+          <li><strong>Alibi:</strong> Home alone, no witnesses</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CRIME SCENE MAP ============ -->
+  <section class="crime-map-section">
+
+    <h2>Crime Scene Investigation Map</h2>
+
+    <div class="map-board">
+
+        <!-- Background Map -->
+        <img src="images/city-map.jpg" class="map-image" alt="Vintage Map">
+
+        <!-- Red Threads -->
+        <div class="thread t1"></div>
+        <div class="thread t2"></div>
+        <div class="thread t3"></div>
+        <div class="thread t4"></div>
+        <div class="thread t5"></div>
+        <div class="thread t6"></div>
+        <div class="thread t7"></div>
+        <div class="thread t8"></div>
+
+        <img src="images/cityMap.png" class="map-image" alt="Vintage Map">
+        <!-- Victim House -->
+        <div class="polaroid house">
+            <div class="push-pin"></div>
+            <img src="images/house.jpg" alt="">
+            <p>Victim House</p>
+        </div>
+
+        <!-- Hotel -->
+        <div class="polaroid hotel">
+            <div class="push-pin"></div>
+            <img src="images/hotel.jpg" alt="">
+            <p>Grand Hotel</p>
+        </div>
+
+        <!-- Bank -->
+        <div class="polaroid bank">
+            <div class="push-pin"></div>
+            <img src="images/bank.jpg" alt="">
+            <p>Central Bank</p>
+        </div>
+
+        <!-- Warehouse -->
+        <div class="polaroid warehouse">
+            <div class="push-pin"></div>
+            <img src="images/Warehouse.jpg" alt="">
+            <p>Warehouse</p>
+        </div>
+
+        <!-- Park -->
+        <div class="polaroid park">
+            <div class="push-pin"></div>
+            <img src="images/park.jpg" alt="">
+            <p>City Park</p>
+        </div>
+
+        <div class="confidential">
+            CONFIDENTIAL
+        </div>
+
+        <div class="compass">
+            🧭
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- ============ EVIDENCE BOARD ============ -->
+  <section class="row">
+    <h2 class="section-label">🧷 Evidence Board</h2>
+  </section>
+
+  <section class="evidence-grid">
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">🩸 Bloody Knife</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-001</li>
+        <li><strong>Collected By:</strong> Officer Siraz</li>
+        <li><strong>Date:</strong> Mar 14, 2015</li>
+        <li><strong>Description:</strong> Kitchen knife, found near rear entrance</li>
+        <li><strong>Status:</strong> <span class="tag tag-lab">In Lab</span></li>
+      </ul>
+    </article>
+
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">📱 Mobile Phone</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-002</li>
+        <li><strong>Collected By:</strong> Det. Alvar</li>
+        <li><strong>Date:</strong> Mar 14, 2015</li>
+        <li><strong>Description:</strong> Victim's phone, locked, last signal 7:45 PM</li>
+        <li><strong>Status:</strong> <span class="tag tag-pending">Pending Unlock</span></li>
+      </ul>
+    </article>
+
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">🧤 Gloves</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-003</li>
+        <li><strong>Collected By:</strong> Officer Dinesh</li>
+        <li><strong>Date:</strong> Mar 15, 2015</li>
+        <li><strong>Description:</strong> Leather gloves found in hotel dumpster</li>
+        <li><strong>Status:</strong> <span class="tag tag-confirmed">Confirmed</span></li>
+      </ul>
+    </article>
+
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">📷 CCTV Image</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-004</li>
+        <li><strong>Collected By:</strong> Tech. Mahesh </li>
+        <li><strong>Date:</strong> Mar 14, 2015</li>
+        <li><strong>Description:</strong> Lobby footage, unidentified figure at 7:40 PM</li>
+        <li><strong>Status:</strong> <span class="tag tag-lab">Under Review</span></li>
+      </ul>
+    </article>
+
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">💰 Cash</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-005</li>
+        <li><strong>Collected By:</strong> Det. Alvar</li>
+        <li><strong>Date:</strong> Mar 15, 2015</li>
+        <li><strong>Description:</strong> $4,200 found in victim's coat lining</li>
+        <li><strong>Status:</strong> <span class="tag tag-confirmed">Logged</span></li>
+      </ul>
+    </article>
+
+    <article class="card paper evidence-card">
+      <h3 class="evidence-title">🔑 Key</h3>
+      <ul class="info-list tight">
+        <li><strong>No.:</strong> EV-006</li>
+        <li><strong>Collected By:</strong> Officer Siraz</li>
+        <li><strong>Date:</strong> Mar 16, 2015</li>
+        <li><strong>Description:</strong> Unmarked key, fits unknown warehouse lock</li>
+        <li><strong>Status:</strong> <span class="tag tag-pending">Investigating</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="row">
+    <div class="card paper pinned timeline-card" style="--rot:1deg">
+      <span class="pin"></span>
+      <h2 class="card-title">⏱️ Timeline of Events</h2>
+      <ol class="timeline">
+        <li>
+          <span class="time">7:00 PM</span>
+          <span class="event">Victim enters hotel</span>
+        </li>
+        <li>
+          <span class="time">7:20 PM</span>
+          <span class="event">Witness spots suspect near lobby</span>
+        </li>
+        <li>
+          <span class="time">7:45 PM</span>
+          <span class="event">Victim's phone switched off</span>
+        </li>
+        <li>
+          <span class="time">8:10 PM</span>
+          <span class="event">Police called to the scene</span>
+        </li>
+        <li>
+          <span class="time">8:30 PM</span>
+          <span class="event">Investigation begins</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ WITNESS STATEMENTS ============ -->
+  <section class="row">
+    <h2 class="section-label">🗣️ Witness Statements</h2>
+  </section>
+
+  <section class="sticky-grid">
+    <div class="sticky sticky-yellow" style="--rot:-4deg">"I heard shouting around 7:30."</div>
+    <div class="sticky sticky-pink" style="--rot:3deg">"I saw a black car leave fast."</div>
+    <div class="sticky sticky-blue" style="--rot:-2deg">"Someone was running near the back exit."</div>
+    <div class="sticky sticky-green" style="--rot:4deg">"A man in a grey coat looked nervous."</div>
+    <div class="sticky sticky-yellow" style="--rot:2deg">"The lights flickered, then went dark."</div>
+  </section>
+
+  <!-- ============ FORENSIC EVIDENCE ============ -->
+  <section class="row">
+    <h2 class="section-label">🧬 Forensic Evidence</h2>
+  </section>
+
+  <section class="forensic-grid">
+    <div class="card paper forensic-card">
+      <div class="fingerprint-art"></div>
+      <p class="forensic-label">Fingerprint — Lifted from doorknob</p>
+    </div>
+    <div class="card paper forensic-card">
+      <div class="shoeprint-art"></div>
+      <p class="forensic-label">Shoe Print — Size 10, rear alley</p>
+    </div>
+    <div class="card paper forensic-card">
+      <div class="tiremark-art"></div>
+      <p class="forensic-label">Tire Marks — Parking lot, north side</p>
+    </div>
+  </section>
+
+  <!-- ============ DETECTIVE NOTEBOOK ============ -->
+  <section class="row">
+    <div class="notebook">
+      <h2 class="card-title notebook-title">📓 Detective's Notebook</h2>
+      <ul class="notebook-list">
+        <li>Possible motive: financial desperation, not jealousy</li>
+        <li>Need CCTV footage from the rear hotel exit</li>
+        <li>Question Lena Moreau again — alibi unverified</li>
+        <li>Search the abandoned warehouse on 5th &amp; Cole</li>
+        <li>Trace the unmarked key (EV-006)</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="board-footer">
+  <p>Delhi Police Department — Confidential Investigation File</p>
+</footer>
+
+</body>
+</html>
